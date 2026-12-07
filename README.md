@@ -1,14 +1,21 @@
 <div align="center">
-  <!-- Bannière Terminal Animée style macOS / Linux -->
+  <!-- Bannière Terminal Animée (style macOS / Linux inspiré de l'image) -->
   <a href="https://github.com/EDJROSSE">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=4AF626&background=0D1117&center=false&vCenter=true&multiline=true&repeat=true&width=750&height=220&lines=GhostDaemon%40github%3A+~%2Fprofil;%24+whoami+%3E+Steve+Edjrosse+(alias+Ghost%E3%80%86Daemon);%24+cat+formation.txt+%3E+S%C3%A9curit%C3%A9+des+SI+%E2%80%A2+HECM+Calavi+%E2%80%A2+B%C3%A9nin;%24+cat+pratique.txt+%3E+Pentesting+%E2%80%A2+R%C3%A9seau+%E2%80%A2+D%C3%A9veloppement+Web;%24+_" alt="Terminal Animé" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=4AF626&background=0D1117&center=false&vCenter=true&multiline=true&repeat=true&width=780&height=225&lines=steve%40github%3A+~%2Fprofil;%24+whoami+%3E+Steve+Edjrosse;%24+cat+formation.txt+%3E+S%C3%A9curit%C3%A9+des+SI+%E2%80%A2+HECM+Calavi+%E2%80%A2+B%C3%A9nin;%24+cat+pratique.txt+%3E+D%C3%A9veloppement+web+%E2%80%A2+Analyse+r%C3%A9seau+%E2%80%A2+Pentesting;%24+_" alt="Terminal Animé Steve Edjrosse" />
   </a>
 </div>
+
+<br/>
+
+<!-- Bandeau défilant fluide et chic -->
+<marquee behavior="scroll" direction="left" scrollamount="5">
+  <b>🔐 Cybersécurité &amp; Pentesting</b> &nbsp;•&nbsp; <b>🌐 Administration Réseau (MikroTik &amp; Cisco)</b> &nbsp;•&nbsp; <b>💻 Développement Web &amp; Systèmes</b> &nbsp;•&nbsp; <b>🛠️ Maintenance Informatique</b> &nbsp;•&nbsp; <b>🎓 HECM Calavi — Bénin</b>
+</marquee>
 
 ---
 
 # 💫 About Me:
-Salut, moi c'est **Steve Edjrosse** (alias **Ghost〆Daemon**) 👋<br>
+Salut, moi c'est **Steve Edjrosse** 👋<br>
 🎓 Étudiant en **Sécurité des Systèmes d'Information** à **HECM Calavi** (Bénin) et technicien en maintenance informatique.<br>
 🔐 Passionné par la cybersécurité, l'administration réseau et le développement web.<br>
 💻 Je conçois des applications web et j'explore la sécurité offensive et défensive (**Kali Linux, Pentesting, MikroTik, Cisco**).<br>
@@ -51,7 +58,7 @@ Salut, moi c'est **Steve Edjrosse** (alias **Ghost〆Daemon**) 👋<br>
 
 <div align="center">
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1200&color=4AF626&background=0D1117&center=true&vCenter=true&width=700&height=45&lines=Scanning+ports...+%7C+Hardening+networks...+%7C+Building+web+apps;Kali+Linux+%E2%80%A2+MikroTik+%E2%80%A2+Cisco+%E2%80%A2+Python+%26+C" alt="Cyber Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1100&color=4AF626&background=0D1117&center=true&vCenter=true&width=740&height=48&lines=Offensive+%26+Defensive+Security+%7C+Network+Admin+%7C+Web+Dev;Kali+Linux+%E2%80%A2+MikroTik+%E2%80%A2+Cisco+%E2%80%A2+Python+%26+C" alt="Animation Compétences" />
 </div>
 
 ---
@@ -88,5 +95,5 @@ Salut, moi c'est **Steve Edjrosse** (alias **Ghost〆Daemon**) 👋<br>
     <img src="https://komarev.com/ghpvc/?username=EDJROSSE&icon=0&color=4AF626&style=for-the-badge" alt="Profile Views" />
   </a>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:4AF626&height=120&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:4AF626&height=125&section=footer" width="100%" alt="Footer Wave" />
 </div>
