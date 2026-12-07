@@ -43,4 +43,50 @@ Salut, moi c'est **Steve Edjrosse** (alias **Ghost〆Daemon**) 👋<br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat&logo=mikrotik&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
-![Anaconda](
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white)
+![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+
+<div align="center">
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1200&color=4AF626&background=0D1117&center=true&vCenter=true&width=700&height=45&lines=Scanning+ports...+%7C+Hardening+networks...+%7C+Building+web+apps;Kali+Linux+%E2%80%A2+MikroTik+%E2%80%A2+Cisco+%E2%80%A2+Python+%26+C" alt="Cyber Banner" />
+</div>
+
+---
+
+# 📊 GitHub Stats:
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=EDJROSSE&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=EDJROSSE&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=EDJROSSE&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Langs" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EDJROSSE&bg_color=0D1117&color=4AF626&line=4AF626&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=EDJROSSE&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+</div>
+
+---
+
+### ✍️ Random Dev Quote
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+</div>
+
+---
+
+<div align="center">
+  <a href="https://visitcount.itsvg.in">
+    <img src="https://komarev.com/ghpvc/?username=EDJROSSE&icon=0&color=4AF626&style=for-the-badge" alt="Profile Views" />
+  </a>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:4AF626&height=120&section=footer" width="100%" alt="Footer Wave" />
+</div>
