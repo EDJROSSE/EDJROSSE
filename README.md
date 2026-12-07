@@ -1,5 +1,5 @@
 # 💫 About Me:
-Salut, moi c'est Steve Edjrosse (alias Ghost〆Daemon) 👋<br>🎓 Étudiant en Sécurité des Systèmes d'Information à HECM Calavi (Bénin) et technicien en maintenance informatique.<br>🔐 Passionné par la cybersécurité, l'administration réseau et le développement web.<br>💻 Je conçois des applications web et j'explore la sécurité offensive et défensive (Kali Linux, Pentesting, MikroTik, Cisco).<br>- 🎯 **Objectif :** Approfondir mes compétences en sécurité offensive/défensive et devenir administrateur/ingénieur en  Cybersécurité et reseau.
+Salut, moi c'est Steve Edjrosse (alias Ghost〆Daemon) 👋<br>🎓 Étudiant en Sécurité des Systèmes d'Information à HECM Calavi (Bénin) et technicien en maintenance informatique.<br>🔐 Passionné par la cybersécurité, l'administration réseau et le développement web.<br>💻 Je conçois des applications web et j'explore la sécurité offensive et défensive (Kali Linux, Pentesting, MikroTik, Cisco).<br>🎯 **Objectif :** Approfondir mes compétences en sécurité offensive/défensive et devenir administrateur/ingénieur en  Cybersécurité et reseau.
 
 
 ## 🌐 Socials:
